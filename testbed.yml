@@ -1,0 +1,33 @@
+# Selene standard library for test bed test files: Roblox globals + test framework globals
+base: roblox
+globals:
+  describe:
+    any: true
+  it:
+    any: true
+  skip:
+    any: true
+  xit:
+    any: true
+  beforeEach:
+    any: true
+  afterEach:
+    any: true
+  afterAll:
+    any: true
+  beforeAll:
+    any: true
+  expect:
+    any: true
+  world:
+    any: true
+  ctx:
+    any: true
+  PROTOTYPE_DIR:
+    any: true
+  PROTOTYPE_NAME:
+    any: true
+  TESTBED_ROOT:
+    any: true
+  World:
+    any: true

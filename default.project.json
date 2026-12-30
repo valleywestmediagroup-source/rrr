@@ -1,0 +1,97 @@
+{
+  "name": "RagdollWrestling",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Shared": {
+        "$path": "src/shared"
+      },
+      "LocalEvents": {
+        "PoseButton": {
+          "$className": "BindableEvent"
+        },
+        "ActionButton": {
+          "$className": "BindableEvent"
+        },
+        "$className": "Folder"
+      },
+      "Remotes": {
+        "TriggerPose": {
+          "$className": "RemoteEvent"
+        },
+        "Move": {
+          "$className": "RemoteEvent"
+        },
+        "Action": {
+          "$className": "RemoteEvent"
+        },
+        "StateSync": {
+          "$className": "RemoteEvent"
+        },
+        "Notify": {
+          "$className": "RemoteEvent"
+        },
+        "Request": {
+          "$className": "RemoteFunction"
+        },
+        "$className": "Folder",
+        "Impulse": {
+          "$className": "RemoteEvent"
+        },
+        "Lobby": {
+          "$className": "RemoteEvent"
+        },
+        "RopeImpact": {
+          "$className": "RemoteEvent"
+        },
+        "CombatFeedback": {
+          "$className": "RemoteEvent"
+        },
+        "Matchmaking": {
+          "$className": "RemoteEvent"
+        },
+        "MatchmakingState": {
+          "$className": "RemoteEvent"
+        },
+        "MatchResults": {
+          "$className": "RemoteEvent"
+        }
+      }
+    },
+    "ServerScriptService": {
+      "Server": {
+        "$path": "src/server"
+      }
+    },
+    "StarterPlayer": {
+      "$properties": {
+        "EnableMouseLockOption": false,
+        "DevTouchMovementMode": "Scriptable"
+      },
+      "StarterPlayerScripts": {
+        "$path": "src/client",
+        "GUI": {
+          "$path": "src/gui"
+        }
+      }
+    },
+    "Players": {
+      "$properties": {
+        "CharacterAutoLoads": false
+      }
+    },
+    "Lighting": {
+      "$properties": {
+        "ClockTime": 14,
+        "Brightness": 2
+      }
+    },
+    "Workspace": {
+      "$properties": {
+        "StreamingEnabled": false,
+        "Gravity": 196.2,
+        "FallenPartsDestroyHeight": -50
+      }
+    }
+  }
+}

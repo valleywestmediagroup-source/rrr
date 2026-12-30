@@ -1,0 +1,23 @@
+-- Swappable interface colors, fonts, spacing and icons.
+return {
+	Font = Enum.Font.GothamMedium,
+	FontBold = Enum.Font.GothamBold,
+	Background = Color3.fromRGB(29, 31, 52),
+	Panel = Color3.fromRGB(40, 43, 71),
+	PanelLight = Color3.fromRGB(57, 61, 96),
+	Accent = Color3.fromRGB(255, 193, 59),
+	AccentText = Color3.fromRGB(35, 30, 40),
+	Primary = Color3.fromRGB(85, 113, 231),
+	Danger = Color3.fromRGB(220, 75, 95),
+	Success = Color3.fromRGB(65, 181, 125),
+	Text = Color3.fromRGB(248, 247, 255),
+	Muted = Color3.fromRGB(177, 181, 209),
+	Locked = Color3.fromRGB(67, 68, 85),
+	Corner = UDim.new(0, 10),
+	SmallCorner = UDim.new(0, 6),
+	PreviewBackground = Color3.fromRGB(69, 78, 119),
+	PreviewAmbient = Color3.fromRGB(200, 200, 210),
+	PreviewLight = Color3.fromRGB(255, 255, 255),
+	PreviewDirection = Vector3.new(-1, -1, 1),
+	Title = "Rubber Ring Rumble",
+}
